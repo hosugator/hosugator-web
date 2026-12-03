@@ -64,6 +64,8 @@ export const outreaches: Outreach[] = [
   { slug: 'lomin', company: '로민', appliedAt: '2026-11-18', role: 'ML 엔지니어' },
   // 초안 페이지는 로컬(apply/saltlux 작업 트리)에만 있다. 이 항목만 main 에 올린다.
   { slug: 'catchtable', company: '와드(캐치테이블)', appliedAt: '2026-11-22', role: 'AI Agent Engineer' },
+  // 초안 페이지는 로컬(작업 트리의 app/resume/inezy-v2)에만 있다. 이 항목만 main 에 올린다.
+  { slug: 'inezy', company: '인이지', appliedAt: '2026-12-03', role: 'AI연구소 AI엔지니어/데이터분석가' },
 
   // ── 채울 곳 1 ─────────────────────────────────────────────────────────
   // 지원할 때마다 한 줄씩 추가한다. 예:
